@@ -14,7 +14,7 @@
       <h2>🛡️ CyberLab</h2>
       <nav>
         <a href="#">Inicio</a>
-        <a href="#">Cursos</a>
+        <a href="#cursos">Cursos</a>
         <a href="#">Laboratorios</a>
         <a href="#">Quizzes</a>
         <a href="#">Progreso</a>
@@ -23,55 +23,76 @@
 
     <main class="main">
 
-      <section class="hero">
-        <p class="tag">Academia de Ciberseguridad</p>
-        <h1>Domina el arte de la ciberseguridad</h1>
-        <p>
-          Aprende redes, Linux, Nmap, Wireshark, Python, OWASP y laboratorios éticos paso a paso.
-        </p>
-        <button id="startBtn">Comenzar ruta</button>
-      </section>
+ <section class="courses" id="cursos">
+    <h2>Ruta de aprendizaje</h2>
 
-      <section class="stats">
-        <div>
-          <h3>8</h3>
-          <p>Módulos</p>
-        </div>
-        <div>
-          <h3>0%</h3>
-          <p>Progreso</p>
-        </div>
-        <div>
-          <h3>Principiante</h3>
-          <p>Nivel actual</p>
-        </div>
-      </section>
+    <div class="grid">
+    <div class="card">
+      <span class="level">Principiante</span>
+      <h3>Fundamentos de Ciberseguridad</h3>
+      <p>Conceptos básicos, amenazas, riesgos, buenas prácticas y ética.</p>
+      <button>Ver curso</button>
+    </div>
 
-      <section class="courses">
-        <h2>Ruta inicial</h2>
+    <div class="card">
+      <span class="level">Principiante</span>
+      <h3>Redes para Seguridad</h3>
+      <p>IP, puertos, DNS, TCP, UDP, HTTP, HTTPS y análisis básico.</p>
+      <button>Ver curso</button>
+    </div>
 
-        <div class="grid">
-          <div class="card">
-            <h3>Fundamentos</h3>
-            <p>Conceptos básicos, amenazas, riesgos y buenas prácticas.</p>
-          </div>
+    <div class="card">
+      <span class="level">Principiante</span>
+      <h3>Linux para Pentesting</h3>
+      <p>Terminal, permisos, usuarios, archivos y comandos esenciales.</p>
+      <button>Ver curso</button>
+    </div>
 
-          <div class="card">
-            <h3>Redes</h3>
-            <p>IP, puertos, DNS, TCP, UDP, HTTP y HTTPS.</p>
-          </div>
+    <div class="card">
+      <span class="level">Intermedio</span>
+      <h3>Nmap y Escaneo</h3>
+      <p>Descubrimiento de hosts, puertos, servicios y versiones en laboratorio.</p>
+      <button>Ver curso</button>
+    </div>
 
-          <div class="card">
-            <h3>Linux</h3>
-            <p>Terminal, permisos, usuarios, archivos y comandos esenciales.</p>
-          </div>
+    <div class="card">
+      <span class="level">Intermedio</span>
+      <h3>Wireshark</h3>
+      <p>Captura de tráfico, filtros, análisis de paquetes y protocolos.</p>
+      <button>Ver curso</button>
+    </div>
 
-          <div class="card">
-            <h3>Nmap</h3>
-            <p>Escaneo de hosts, puertos, servicios y versiones en laboratorio.</p>
-          </div>
-        </div>
-      </section>
+    <div class="card">
+      <span class="level">Intermedio</span>
+      <h3>Python para Ciberseguridad</h3>
+      <p>Scripts educativos, automatización, análisis de logs y herramientas propias.</p>
+      <button>Ver curso</button>
+    </div>
+
+    <div class="card">
+      <span class="level">Avanzado</span>
+      <h3>OWASP Top 10</h3>
+      <p>Vulnerabilidades web comunes, mitigación y prácticas seguras.</p>
+      <button>Ver curso</button>
+    </div>
+
+    <div class="card">
+      <span class="level">Laboratorio</span>
+      <h3>Laboratorios Éticos</h3>
+      <p>Kali, Metasploitable, DVWA y Juice Shop en entornos autorizados.</p>
+      <button>Ver curso</button>
+    </div>
+  </div>
+</section>
+
+<section class="course-detail" id="courseDetail">
+  <h2 id="courseTitle">Selecciona un curso</h2>
+  <p id="courseDescription">
+    Pulsa en “Ver curso” para ver el contenido inicial.
+  </p>
+
+  <ul id="courseLessons"></ul>
+</section>
 
       <section class="warning">
         ⚠️ Uso ético: esta app es solo para laboratorios propios, CTFs y entornos autorizados.

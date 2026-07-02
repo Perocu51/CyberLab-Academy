@@ -110,11 +110,6 @@ button {
   font-size: 28px;
 }
 
-.stats p,
-.card p {
-  color: #94a3b8;
-}
-
 .courses h2 {
   margin-bottom: 18px;
 }
@@ -126,7 +121,20 @@ button {
 }
 
 .card {
-  transition: 0.3s;
+  background: #0f1a2e;
+  border: 1px solid #1d2b45;
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+}
+  
+.card p {
+  color: #b8c4d9;
+  line-height: 1.5;
+  margin: 12px 0 18px;
 }
 
 .card:hover {
@@ -142,6 +150,39 @@ button {
 .warning {
   margin-top: 25px;
   color: #fbbf24;
+}
+
+.course-detail {
+  margin-top: 28px;
+  background: #0f1a2e;
+  border: 1px solid #00ff88;
+  border-radius: 20px;
+  padding: 28px;
+  display: none;
+}
+
+.course-detail.active {
+  display: block;
+}
+
+.course-detail h2 {
+  color: #00ff88;
+  margin-bottom: 12px;
+}
+
+.course-detail p {
+  color: #b8c4d9;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.course-detail ul {
+  padding-left: 20px;
+  color: #ffffff;
+}
+
+.course-detail li {
+  margin-bottom: 8px;
 }
 
 @media (max-width: 900px) {
